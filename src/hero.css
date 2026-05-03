@@ -1,0 +1,341 @@
+.framer-12jsqv5 {
+    min-height: 100vh;
+    background: #000;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 120px 20px 80px;
+    font-family: "Figtree", sans-serif;
+}
+
+.framer-1x6uj5v-container {
+    position: absolute;
+    top: 140px;
+    z-index: 5;
+}
+
+.framer-vL2XT {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 7px 14px 7px 7px;
+    border: 1px solid #222;
+    background: rgba(13, 13, 13, 0.8);
+    border-radius: 20px;
+    animation: badgeIn 0.7s ease forwards;
+}
+
+.framer-tcvtcw {
+    background: rgb(129, 74, 200);
+    border-radius: 12px;
+    padding: 6px 10px;
+}
+
+.framer-tcvtcw p,
+.framer-finzms p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.framer-1tugo5b {
+    position: relative;
+    z-index: 4;
+    text-align: center;
+    max-width: 1100px;
+}
+
+.framer-187ailk h1 {
+    font-size: clamp(52px, 9vw, 126px);
+    line-height: 0.92;
+    letter-spacing: -0.075em;
+    font-weight: 800;
+    margin: 0;
+}
+
+.framer-187ailk h1 span,
+.framer-18epya1 p span {
+    display: inline-block;
+    margin-right: 22px;
+    animation: wordUp 0.8s ease forwards;
+    opacity: 0;
+}
+
+.framer-187ailk h1 span:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.framer-187ailk h1 span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.framer-187ailk h1 span:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.framer-187ailk h1 span:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.framer-187ailk h1 span:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+.framer-187ailk h1 span:nth-child(6) {
+    animation-delay: 0.6s;
+}
+
+.framer-18epya1 p {
+    margin: 28px auto 0;
+    max-width: 680px;
+    font-size: 22px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.framer-18epya1 p span {
+    margin-right: 6px;
+    animation-delay: 0.8s;
+}
+
+.framer-13fg4xq {
+    margin-top: 42px;
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    animation: ctaIn 0.8s ease 1s forwards;
+    opacity: 0;
+}
+
+.framer-mscS8 {
+    height: 52px;
+    min-width: 158px;
+    border-radius: 6px;
+    overflow: hidden;
+    text-decoration: none;
+    color: #fff;
+    display: block;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow:
+        rgba(0, 0, 0, 0.15) 0px 0.7px 0.7px,
+        rgba(0, 0, 0, 0.14) 0px 3.6px 3.6px,
+        rgba(0, 0, 0, 0.1) 0px 13px 13px;
+}
+
+.purple-btn {
+    background: rgb(129, 74, 200);
+}
+
+.dark-btn {
+    background: rgba(13, 13, 13, 0.8);
+}
+
+.framer-1hhkatf {
+    height: 104px;
+    transition: transform 0.35s ease;
+}
+
+.framer-mscS8:hover .framer-1hhkatf {
+    transform: translateY(-52px);
+}
+
+.framer-15k178i,
+.framer-4obbbk {
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 0 20px;
+}
+
+.framer-15k178i p,
+.framer-4obbbk p {
+    margin: 0;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.framer-mscS8 svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: #fff;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.framer-v5tokv {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.framer-q5ecxp {
+    position: absolute;
+    width: 760px;
+    height: 760px;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    background:
+        radial-gradient(circle, rgba(129, 74, 200, 0.28), transparent 58%),
+        conic-gradient(transparent, rgba(129, 74, 200, 0.5), transparent);
+    border: 1px solid rgba(129, 74, 200, 0.22);
+    animation: rotateBig 28s linear infinite;
+}
+
+.framer-1mwerlq {
+    position: absolute;
+    width: 390px;
+    height: 390px;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.08), transparent 65%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    animation: rotateSmall 14s linear infinite reverse;
+}
+
+.framer-s696he-container {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    opacity: 0.45;
+    pointer-events: none;
+}
+
+.particle-bg {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+}
+
+.particle-bg span {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: white;
+    border-radius: 50%;
+    animation: particleMove 5s ease-in-out infinite;
+}
+
+.framer-1wt1rzf {
+    position: absolute;
+    width: 430px;
+    height: 430px;
+    border-radius: 296px;
+    background: #000;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 90px 120px rgba(0, 0, 0, 0.86);
+}
+
+@keyframes wordUp {
+    from {
+        opacity: 0;
+        transform: translateY(55px) rotateX(-30deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) rotateX(0);
+    }
+}
+
+@keyframes badgeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes ctaIn {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes rotateBig {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+@keyframes rotateSmall {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(-360deg);
+    }
+}
+
+@keyframes particleMove {
+
+    0%,
+    100% {
+        opacity: 0.25;
+        transform: translateY(0);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translateY(-30px);
+    }
+}
+
+@media (max-width: 768px) {
+    .framer-12jsqv5 {
+        padding-top: 130px;
+    }
+
+    .framer-1x6uj5v-container {
+        top: 105px;
+    }
+
+    .framer-187ailk h1 span {
+        margin-right: 10px;
+    }
+
+    .framer-18epya1 p {
+        font-size: 17px;
+    }
+
+    .framer-13fg4xq {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .framer-q5ecxp {
+        width: 520px;
+        height: 520px;
+    }
+
+    .framer-1mwerlq {
+        width: 280px;
+        height: 280px;
+    }
+}
